@@ -1,0 +1,11 @@
+EmailText,Label
+"Congratulations! You have won $1000. Click http://fake.com to claim",Phishing
+"Meeting scheduled tomorrow at 10 AM",Safe
+"Verify your account immediately by clicking this link",Phishing
+"Project report attached for review",Safe
+"Your bank account has been locked. Login now.",Phishing
+"Team meeting postponed to Friday",Safe
+"Claim your free iPhone today",Phishing
+"Invoice attached for your reference",Safe
+"Urgent action required to verify account",Phishing
+"Happy birthday from the HR team",Safe
